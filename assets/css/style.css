@@ -1,0 +1,150 @@
+/* ===========================
+   TechZone Custom Styles
+   =========================== */
+
+/* Dark mode variables */
+[data-bs-theme="dark"] {
+    --bg-card: #1e1e2e;
+    --text-primary: #e0e0e0;
+}
+
+[data-bs-theme="light"] {
+    --bg-card: #ffffff;
+    --text-primary: #212529;
+}
+
+/* Hero Banner */
+.hero-banner {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    border: 1px solid rgba(255, 193, 7, 0.2);
+}
+
+/* Product Cards */
+.product-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid rgba(0,0,0,0.08);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15) !important;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: -0.5px;
+}
+
+/* Buttons */
+.btn-warning {
+    color: #212529;
+}
+
+/* Cards */
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Toast animations */
+.toast {
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Badge on nav links */
+.nav-link .badge {
+    font-size: 0.6rem;
+    padding: 0.2em 0.45em;
+}
+
+/* Footer links hover */
+footer a:hover {
+    color: #ffc107 !important;
+}
+
+/* Form focus */
+.form-control:focus,
+.form-select:focus {
+    border-color: #ffc107;
+    box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.25);
+}
+
+/* Table styling */
+.table-hover tbody tr:hover {
+    background-color: rgba(255, 193, 7, 0.05);
+}
+
+/* Accordion */
+.accordion-button:not(.collapsed) {
+    background-color: rgba(255, 193, 7, 0.1);
+    color: inherit;
+}
+
+/* Pagination */
+.page-item.active .page-link {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #212529;
+}
+
+.page-link {
+    color: #ffc107;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ffc107;
+    border-radius: 4px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .hero-banner {
+        padding: 2rem !important;
+    }
+
+    .hero-banner h1 {
+        font-size: 1.5rem;
+    }
+
+    .btn-group {
+        flex-wrap: wrap;
+    }
+}
+
+/* Admin stats cards */
+.card .bi {
+    line-height: 1;
+}
+
+/* Loading spinner */
+.spinner-border {
+    color: #ffc107;
+}
+
+/* Suggestion buttons */
+.suggestion-btn:hover {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #212529;
+}
